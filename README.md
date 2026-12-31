@@ -11,17 +11,29 @@ I'm Samarth, Founder & CTO at [Bharti Nexus Technologies](https://www.bhartinexu
 
 ## Selected projects
 
-### [Smart Company Assistant](https://github.com/samarth3394/Smart-Company-Assistant)
+### BREXAL
 
-I built a support assistant that answers policy questions, looks up sample orders and turns conversations into structured tickets. LangGraph routes each request, and the RAG pipeline uses FAISS to find relevant passages for Gemini.
+BREXAL helps developers catch errors before deployment and monitor uptime in production. Its source maps trace errors in minified JavaScript back to the original file and line.
 
-[Request routing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/graph.py) · [Document indexing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/ingest.py)
+[Python SDK](https://pypi.org/project/brexal/) · [Node.js SDK](https://www.npmjs.com/package/brexal-node)
 
 ### [Neural Network Architecture Studio](https://github.com/samarth3394/Neural-Network-Architecture-Studio-NNAS-)
 
 Draw a network in the editor and the backend checks tensor shapes layer by layer before compiling the graph into a PyTorch model.
 
 [Graph compiler](https://github.com/samarth3394/Neural-Network-Architecture-Studio-NNAS-/blob/main/backend/app/ml/compiler.py) · [Model tests](https://github.com/samarth3394/Neural-Network-Architecture-Studio-NNAS-/blob/main/backend/tests/test_ml_core.py)
+
+### [CodeMap](https://github.com/samarth3394/CodeMap)
+
+CodeMap helps developers explore the structure of a Python project. Its FastAPI backend parses uploaded source files without running them and counts modules, classes and functions.
+
+[Source analysis](https://github.com/samarth3394/CodeMap/blob/main/backend/app/services/zip_service.py) · [Upload tests](https://github.com/samarth3394/CodeMap/blob/main/backend/tests/test_upload_security.py)
+
+### [Smart Company Assistant](https://github.com/samarth3394/Smart-Company-Assistant)
+
+I built a support assistant that answers policy questions, looks up sample orders and turns conversations into structured tickets. LangGraph routes each request, and the RAG pipeline uses FAISS to find relevant passages for Gemini.
+
+[Request routing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/graph.py) · [Document indexing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/ingest.py)
 
 ### [Voice Cleaner](https://github.com/samarth3394/Video-Background-Noice-Remover-Agent)
 
