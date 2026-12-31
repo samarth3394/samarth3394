@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I'm Samarth, Founder & CTO at [Bharti Nexus Technologies](https://www.bhartinexus.in) in Pune, India. I build AI applications and the Python services behind them, from document search for support teams to rainfall forecasting for Maharashtra.
+I'm Samarth, Founder & CTO at [Bharti Nexus Technologies](https://www.bhartinexus.in) in Pune, India. I build AI applications and the Python services behind them, from document search for support teams to speech isolation in videos.
 
 [LinkedIn](https://www.linkedin.com/in/samarth-choudhar-516b692b3/) · [Email](mailto:samarthchoudhar56@gmail.com) · [All repositories](https://github.com/samarth3394?tab=repositories)
 
@@ -16,12 +16,6 @@ I'm Samarth, Founder & CTO at [Bharti Nexus Technologies](https://www.bhartinexu
 I built a support assistant that answers policy questions, looks up sample orders and turns conversations into structured tickets. LangGraph routes each request, and the RAG pipeline uses FAISS to find relevant passages for Gemini.
 
 [Request routing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/graph.py) · [Document indexing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/ingest.py)
-
-### [FloodSense](https://github.com/samarth3394/-FloodSense)
-
-This prototype uses a PyTorch GRU to estimate heavy rainfall risk at 36 locations across Maharashtra for the next 24, 48 and 72 hours. It uses rainfall thresholds as a proxy for flooding.
-
-[GRU model](https://github.com/samarth3394/-FloodSense/blob/main/ml/models/gru_model.py) · [FastAPI service](https://github.com/samarth3394/-FloodSense/blob/main/backend/app/services/model_service.py)
 
 ### [Neural Network Architecture Studio](https://github.com/samarth3394/Neural-Network-Architecture-Studio-NNAS-)
 
