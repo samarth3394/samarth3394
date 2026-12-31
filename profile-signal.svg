@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title">
+  <title id="title">Samarth Choudhar — Generative AI and Python backend engineering</title>
+  <style>
+    .paper {fill:#f2f7fc} .ink {fill:#102a43} .sub {fill:#285576}
+    .wave {stroke:url(#ribbon);stroke-width:1.8;fill:none}
+    .accent {stop-color:#2369d9} .sea {stop-color:#008779}
+    @media (prefers-color-scheme:dark) {
+      .paper {fill:#111e2e} .ink {fill:#f0f6fc} .sub {fill:#b4cde5}
+      .accent {stop-color:#74a6ff} .sea {stop-color:#52dfca}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .wave {animation:unfold 3.6s cubic-bezier(.3,.65,.23,1) both;transform-origin:760px 120px}
+      @keyframes unfold {
+        from {transform:translate(18px,12px) scale(1,.64);opacity:.4}
+        to {transform:translate(0,0) scale(1);opacity:1}
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ribbon" gradientUnits="userSpaceOnUse" x1="485" x2="970">
+      <stop class="accent" stop-opacity="0"/>
+      <stop class="accent" offset=".32" stop-opacity=".6"/>
+      <stop class="accent" offset=".56"/>
+      <stop class="sea" offset="1"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="216" rx="16"/></clipPath>
+  </defs>
+  <rect class="paper" width="960" height="216" rx="16"/>
+  <g clip-path="url(#frame)">
+  <g class="wave">
+    <path d="M 481 195 C 600 193 605 30 708 99 S 864 243 991 2"/>
+    <path d="M 481 195 C 600 193 607 31 710 99 S 865 242 991 6"/>
+    <path d="M 481 194 C 600 192 609 32 711 100 S 866 240 991 10"/>
+    <path d="M 481 194 C 600 192 611 35 713 101 S 868 235 991 14"/>
+    <path d="M 481 193 C 600 191 614 39 714 102 S 869 230 991 19"/>
+    <path d="M 481 193 C 600 191 616 44 716 104 S 870 223 991 23"/>
+    <path d="M 481 193 C 600 190 618 50 717 106 S 871 214 991 27"/>
+    <path d="M 481 192 C 600 190 620 57 719 108 S 872 205 991 31"/>
+    <path d="M 481 192 C 600 189 622 64 720 110 S 874 194 991 35"/>
+    <path d="M 481 191 C 600 189 624 72 722 113 S 875 183 991 39"/>
+    <path d="M 481 191 C 600 188 626 81 723 115 S 876 171 991 43"/>
+    <path d="M 481 191 C 600 188 628 90 725 118 S 877 158 991 47"/>
+    <path d="M 481 190 C 600 187 631 99 726 121 S 878 145 991 52"/>
+    <path d="M 481 190 C 600 187 633 109 728 125 S 879 131 991 56"/>
+    <path d="M 481 189 C 600 186 635 119 729 128 S 881 117 991 60"/>
+    <path d="M 481 189 C 600 186 637 129 731 131 S 882 102 991 64"/>
+    <path d="M 481 189 C 600 185 639 139 732 135 S 883 88 991 68"/>
+    <path d="M 481 188 C 600 185 641 149 734 138 S 884 73 991 72"/>
+    <path d="M 481 188 C 600 184 643 159 735 141 S 885 58 991 76"/>
+    <path d="M 481 187 C 600 184 645 169 737 144 S 887 44 991 80"/>
+    <path d="M 481 187 C 600 183 648 179 738 148 S 888 30 991 85"/>
+    <path d="M 481 186 C 600 183 650 188 740 151 S 889 17 991 89"/>
+    <path d="M 481 186 C 600 182 652 197 741 154 S 890 4 991 93"/>
+    <path d="M 481 186 C 600 182 654 206 743 156 S 891 -8 991 97"/>
+    <path d="M 481 185 C 600 181 656 214 744 159 S 893 -19 991 101"/>
+    <path d="M 481 185 C 600 181 658 221 746 161 S 894 -30 991 105"/>
+    <path d="M 481 184 C 600 180 660 228 747 163 S 895 -39 991 109"/>
+    <path d="M 481 184 C 600 180 662 234 749 165 S 896 -48 991 113"/>
+    <path d="M 481 184 C 600 179 665 239 750 167 S 897 -55 991 118"/>
+    <path d="M 481 183 C 600 179 667 243 752 168 S 898 -60 991 122"/>
+    <path d="M 481 183 C 600 178 669 246 753 169 S 900 -65 991 126"/>
+    <path d="M 481 182 C 600 178 671 247 755 170 S 901 -67 991 130"/>
+    <path d="M 481 182 C 600 177 673 248 756 170 S 902 -68 991 134"/>
+  </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text class="ink" x="40" y="108" font-weight="700" font-size="58" letter-spacing="-2.5">Samarth Choudhar</text>
+    <text class="sub" x="43" y="151" font-size="30" letter-spacing=".2">Generative AI · Python Backend</text>
+  </g>
+</svg>

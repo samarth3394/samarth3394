@@ -1,112 +1,36 @@
-<div align="center">
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./profile-still.svg">
+    <img src="./profile-signal.svg" width="100%" alt="Samarth Choudhar — Generative AI and Python backend engineering">
+  </picture>
+</p>
 
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/header.svg" alt="Samarth Choudhar - GenAI Developer, Data Scientist" width="100%"/>
+I'm Samarth, Founder & CTO at [Bharti Nexus Technologies](https://www.bhartinexus.in) in Pune, India. I build AI applications and the Python services behind them, from document search for support teams to rainfall forecasting for Maharashtra.
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/samarth-choudhar-516b692b3/) · [Email](mailto:samarthchoudhar56@gmail.com) · [All repositories](https://github.com/samarth3394?tab=repositories)
 
-<a href="https://www.bhartinexus.in"><img src="https://img.shields.io/badge/Bharti%20Nexus-Website-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="https://www.linkedin.com/in/samarth-choudhar-516b692b3"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:samarthchoudhar56@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/samarth3394?tab=followers"><img src="https://img.shields.io/github/followers/samarth3394?label=Followers&style=for-the-badge&logo=github&color=7c3aed" alt="Followers"/></a>
+## Selected projects
 
-<br/><br/>
+### [Smart Company Assistant](https://github.com/samarth3394/Smart-Company-Assistant)
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=Building+production-grade+GenAI+systems;RAG+pipelines+%7C+LLM+apps+%7C+AI+agents;Data+Science+%7C+Machine+Learning;Let's+build+something+intelligent" alt="Typing"/></a>
+I built a support assistant that answers policy questions, looks up sample orders and turns conversations into structured tickets. LangGraph routes each request, and the RAG pipeline uses FAISS to find relevant passages for Gemini.
 
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/divider.svg" width="100%" alt=""/>
+[Request routing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/graph.py) · [Document indexing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/ingest.py)
 
-</div>
+### [FloodSense](https://github.com/samarth3394/-FloodSense)
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/terminal.svg" width="85%" alt="Terminal intro"/>
-</div>
+This prototype uses a PyTorch GRU to estimate heavy rainfall risk at 36 locations across Maharashtra for the next 24, 48 and 72 hours. It uses rainfall thresholds as a proxy for flooding.
 
-<br/>
+[GRU model](https://github.com/samarth3394/-FloodSense/blob/main/ml/models/gru_model.py) · [FastAPI service](https://github.com/samarth3394/-FloodSense/blob/main/backend/app/services/model_service.py)
 
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/divider.svg" width="100%" alt=""/>
+### [Neural Network Architecture Studio](https://github.com/samarth3394/Neural-Network-Architecture-Studio-NNAS-)
 
-## ⚡ Tech Arsenal
+Draw a network in the editor and the backend checks tensor shapes layer by layer before compiling the graph into a PyTorch model.
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/skills.svg" width="100%" alt="Skills marquee"/>
-</div>
+[Graph compiler](https://github.com/samarth3394/Neural-Network-Architecture-Studio-NNAS-/blob/main/backend/app/ml/compiler.py) · [Model tests](https://github.com/samarth3394/Neural-Network-Architecture-Studio-NNAS-/blob/main/backend/tests/test_ml_core.py)
 
-<br/>
+### [Voice Cleaner](https://github.com/samarth3394/Video-Background-Noice-Remover-Agent)
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,docker,kubernetes,aws,azure,postgres,mongodb,tensorflow,pytorch,git,github&perline=14" alt="Skill icons"/>
-</div>
+This Flask app isolates speech in videos with Demucs and replaces the audio track with FFmpeg. Celery workers process uploads in the background using a Redis queue.
 
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/divider.svg" width="100%" alt=""/>
-
-## 🧠 How I Build GenAI Systems
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/rag-pipeline.svg" width="100%" alt="RAG pipeline"/>
-</div>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**🤖 Generative AI**  
-LLM apps, prompt engineering, RAG, AI agents and chatbots with LangChain.
-
-</td>
-<td width="33%" valign="top">
-
-**📊 Data Science & ML**  
-NLP, predictive modelling, feature engineering and end-to-end ML pipelines.
-
-</td>
-<td width="33%" valign="top">
-
-**⚙️ Backend & Deploy**  
-FastAPI, Flask and Django services, containerised and cloud-ready.
-
-</td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/divider.svg" width="100%" alt=""/>
-
-<div align="center">
-
-### 🐍 Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samarth3394/samarth3394/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samarth3394/samarth3394/output/github-snake.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/samarth3394/samarth3394/output/github-snake-dark.svg"/>
-</picture>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/samarth3394/samarth3394/main/assets/divider.svg" width="100%" alt=""/>
-
-## 🌱 Currently Exploring
-
-| 🔭 Focus | 📌 What I'm digging into |
-|:--|:--|
-| **Agentic AI** | Multi-agent workflows, tool-calling LLMs |
-| **Advanced RAG** | Hybrid search, re-ranking, evaluation pipelines |
-| **LLMOps** | Monitoring, deployment and cost optimisation |
-| **System Design** | Scalable architectures for AI products |
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-Got an AI idea, a product to ship, or just want to talk tech?
-
-<a href="https://www.linkedin.com/in/samarth-choudhar-516b692b3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:samarthchoudhar56@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://www.bhartinexus.in"><img src="https://img.shields.io/badge/Bharti%20Nexus-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-
-<br/><br/>
-
-<sub><i>"The best way to predict the future is to build it."</i></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06203a,50:14103a,100:070514&height=140&section=footer&animation=twinkling" width="100%" alt="footer"/>
-
-</div>
+[Audio pipeline](https://github.com/samarth3394/Video-Background-Noice-Remover-Agent/blob/main/remove_bg_noise.py) · [Background jobs](https://github.com/samarth3394/Video-Background-Noice-Remover-Agent/blob/main/tasks.py)
