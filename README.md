@@ -35,6 +35,12 @@ I built a support assistant that answers policy questions, looks up sample order
 
 [Request routing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/graph.py) · [Document indexing](https://github.com/samarth3394/Smart-Company-Assistant/blob/main/src/ingest.py)
 
+### [FloodSense](https://github.com/samarth3394/-FloodSense)
+
+This prototype uses a PyTorch GRU to estimate heavy rainfall risk at 36 locations across Maharashtra for the next 24, 48 and 72 hours. It uses rainfall thresholds as a proxy for flooding.
+
+[GRU model](https://github.com/samarth3394/-FloodSense/blob/main/ml/models/gru_model.py) · [FastAPI service](https://github.com/samarth3394/-FloodSense/blob/main/backend/app/services/model_service.py)
+
 ### [Voice Cleaner](https://github.com/samarth3394/Video-Background-Noice-Remover-Agent)
 
 This Flask app isolates speech in videos with Demucs and replaces the audio track with FFmpeg. Celery workers process uploads in the background using a Redis queue.
